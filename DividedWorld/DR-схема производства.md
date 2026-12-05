@@ -32,7 +32,7 @@ tags: [excalidraw]
 
 Уникальные травы ^Nw6v6Gwb
 
-[[П-лесопилка]] ^mmblF3rM
+[[П-Лесопилка]] ^mmblF3rM
 
 Доски ^McVBD2QC
 
